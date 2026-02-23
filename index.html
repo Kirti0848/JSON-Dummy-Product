@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    
+
+  <nav class="navbar">
+    <div class="nav-content">
+      <h1 class="logo">MyStore</h1>
+
+      <ul class="nav-links">
+    <li><a href="#all" class="cat-link active" data-category="all">All</a></li>
+    <li><a href="#beauty" class="cat-link" data-category="beauty">Beauty</a></li>
+    <li><a href="#fragrances" class="cat-link" data-category="fragrances">Fragrances</a></li>
+    <li><a href="#furniture" class="cat-link" data-category="furniture">Furniture</a></li>
+    <li><a href="#groceries" class="cat-link" data-category="groceries">Groceries</a></li>
+</ul>
+      <div class="nav-icons">
+    <div class="icon-item">
+        <i class="fa-regular fa-heart"></i>
+        <span>Wishlist</span>
+    </div>
+    
+    <a href="cart.html" style="text-decoration: none; color: inherit;">
+        <div class="icon-item">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="nav-cart-count">Cart (0)</span>
+        </div>
+    </a>
+    
+    <div class="search-wrapper">
+        <div class="icon-item" id="search-trigger">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Search</span>
+        </div>
+        <input type="text" id="search-input" placeholder="Search products" />
+    </div>
+</div>
+      
+    </div>
+  </nav>
+  <div class="main-layout">
+    <aside class="sidebar">
+        <div class="filter-header">
+            <span>FILTERS</span>
+            <button id="clear-all">CLEAR ALL</button>
+        </div>
+
+        <div class="filter-section">
+    <p class="section-title">PRICE RANGE</p>
+    <div class="dual-range-container">
+        <div class="price-input-group">
+            <input type="number" id="min-price-input" value="0" min="0">
+            <span>to</span>
+            <input type="number" id="max-price-input" value="2000" min="0">
+        </div>
+        <div class="range-slider">
+            <input type="range" id="min-price-slider" min="0" max="2000" value="0" step="10">
+            <input type="range" id="max-price-slider" min="0" max="2000" value="2000" step="10">
+        </div>
+    </div>
+</div>
+        <div class="filter-section">
+            <p class="section-title">RATING</p>
+            <label class="filter-item"><input type="radio" name="rating" class="rating-filter" value="4"> 4★ & above</label>
+            <label class="filter-item"><input type="radio" name="rating" class="rating-filter" value="3"> 3★ & above</label>
+            <label class="filter-item"><input type="radio" name="rating" class="rating-filter" value="2"> 2★ & above</label>
+        </div>
+
+        <div class="filter-section">
+            <p class="section-title">DISCOUNT</p>
+            <label class="filter-item"><input type="checkbox" class="discount-filter" value="10"> 10% and above</label>
+            <label class="filter-item"><input type="checkbox" class="discount-filter" value="20"> 20% and above</label>
+        </div>
+    </aside>
+
+    <main id="product-container"></main>
+</div>
+
+  <div id="product-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

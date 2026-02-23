@@ -1,0 +1,461 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fffdfd;
+}
+
+/* Navbar & Nav Content */
+.navbar {
+    /* Deep Ink Purple */
+    background-color: #0d0221; 
+    color: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Neon Mint Bottom Glow */
+    border-bottom: 1px solid rgba(0, 255, 194, 0.2);
+    box-shadow: 0 10px 40px -10px rgba(0, 255, 194, 0.15);
+}
+
+.nav-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 30px;
+    /* Gradient Text for the Logo */
+    background: linear-gradient(to right, #00ffc2, #00b8ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -1.5px;
+}
+
+/* Capsule-style Links */
+.nav-links {
+    display: flex;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.05); /* Very subtle transparent box */
+    padding: 6px 20px;
+    border-radius: 100px; /* Capsule shape */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cat-link {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 100px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cat-link:hover {
+    color: #ff8800;
+    background: rgba(0, 255, 194, 0.1); /* Subtle neon glow behind text */
+}
+
+.cat-link.active {
+    background: #ff8800;
+    color: #0d0221; /* Inverts color for active state */
+    box-shadow: 0 0 15px rgba(0, 255, 194, 0.4);
+}
+
+/* Icon Interactions */
+.icon-item {
+    color: #ff8800; /* Neon Icons */
+    transition: filter 0.3s ease;
+}
+
+.icon-item:hover {
+    filter: drop-shadow(0 0 8px #ff8800); /* Glow effect on hover */
+}
+
+.nav-content {
+    max-width: 1457px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+    cursor: pointer;
+    padding-left: 58px;
+}
+
+/* Horizontal Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.cat-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 4px;
+}
+
+.cat-link.active {
+    border-bottom: 2px solid white;
+    font-weight: 700;
+}
+
+/* Icons Group */
+.nav-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.icon-item i {
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+/* Grid & Cards (Your Styling) */
+#product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+    max-width: 1250px;
+    margin: 20px auto;
+    padding: 0 10px;
+        margin-right: unset;
+        box-shadow: #878787;
+}
+
+
+.card {
+    background-color: #fff;
+    border: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+    transform: translateY(-2px);
+}
+
+.img-wrapper {
+    position: relative;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: #c2bdbd;
+}
+
+.img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.badge-bestseller {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #00a591;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 3px 8px;
+}
+
+.card-info { padding: 12px; }
+
+.brand { font-size: 14px; font-weight: 700; color: #878787; margin-bottom: 4px; }
+
+.title { font-size: 14px; color: #212121; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 8px; }
+
+.rating-badge { background-color: #388e3c; color: white; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+
+.star-icon { color: #ffd700; }
+
+.price-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+
+.price { font-weight: 600; font-size: 16px; }
+
+.old-price { text-decoration: line-through; color: #878787; font-size: 13px; }
+
+.discount { color: #388e3c; font-weight: 600; font-size: 13px; }
+.main-layout {
+    display: flex;
+    max-width: 1300px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 170px;
+    flex-shrink: 0;
+    background: white;
+    padding: 0px;
+    border-right: 1px solid #eaeaec;
+    
+    /* NEW: Sticky Logic */
+    position: sticky;
+    top: 80px; /* Adjust this value to match your navbar height */
+    height: calc(100vh - 80px); 
+    overflow-y: auto; /* Allows scrolling inside sidebar if filters are long */
+    scrollbar-width: none; /* Optional: Hides scrollbar on Firefox */
+}
+
+.sidebar::-webkit-scrollbar {
+    display: none; /* Optional: Hides scrollbar on Chrome/Safari */
+}
+
+.filter-section {
+    padding: 15px 0;
+    border-bottom: 1px solid #eaeaec;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #282c3f;
+}
+
+.filter-item {
+    display: block;
+    font-size: 14px;
+    color: #282c3f;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* Myntra-style Pink Checkboxes */
+input[type="checkbox"], input[type="radio"] {
+    accent-color: #ff3f6c;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#clear-all {
+    color: #f18c27;
+    background: none;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    float: right;
+}
+
+/* Adjust the container to fill remaining space */
+#product-container {
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+.price-scale-container {
+    padding: 10px 0;
+}
+
+#price-slider {
+    width: 100%;
+    accent-color: #ff3f6c; /* Matches your pink theme */
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.price-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #282c3f;
+    font-weight: 500;
+}
+
+#price-max-label {
+    color: #ff3f6c;
+    font-weight: 700;
+}
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#search-input {
+    width: 0;
+    opacity: 0;
+    transition: all 0.1s ease;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    padding: 8px;
+    outline: none;
+    margin-left: 10px;
+}
+
+/* When the search is active, expand it */
+.search-wrapper.active #search-input {
+    width: 200px;
+    opacity: 1;
+}
+
+#search-trigger {
+    cursor: pointer;
+}
+/* Dual Range Slider Styling */
+.range-slider {
+    position: relative;
+    height: 5px;
+    background: #e0e0e0; /* Gray track */
+    border-radius: 5px;
+    margin: 25px 0 15px;
+}
+
+.range-slider input {
+    position: absolute;
+    width: 100%;
+    background: none;
+    pointer-events: none;
+    appearance: none;
+    top: -8px;
+    left: 0;
+}
+
+/* Chrome/Safari handles */
+.range-slider input::-webkit-slider-thumb {
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background: #ff3f6c; /* Pink accent color */
+    pointer-events: auto;
+    appearance: none;
+    cursor: pointer;
+    border: 2px solid #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.price-input-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #282c3f;
+}
+
+.price-input-group input {
+    width: 65px;
+    padding: 5px;
+    border: 1px solid #d4d5d9;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+}
+/* Container Layout */
+.quantity-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Style for - and + buttons */
+.qty-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.qty-btn:hover {
+    background-color: #e2e8f0;
+    border-color: #cbd5e1;
+}
+
+/* Number display styling */
+.qty-display {
+    font-size: 1.1rem;
+    font-weight: 700;
+    min-width: 30px;
+    text-align: center;
+    color: #1e293b;
+}
+
+/* Main Add to Cart Button */
+.add-to-cart-btn {
+    background-color: #6366f1; /* Modern Indigo */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s active, background-color 0.3s ease;
+    width: 100%; /* Optional: makes it mobile friendly */
+    box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.2);
+}
+
+.add-to-cart-btn:hover {
+    background-color: #4f46e5;
+    box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+}
+
+.add-to-cart-btn:active {
+    transform: scale(0.98);
+}
+
+#clear-cart-btn {
+    background: transparent;
+    color: #e67676; 
+    border: 1px solid #d4d5d9;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+#clear-cart-btn:hover {
+    color: #ff3f6c; /* MyStore Pink */
+    border-color: #ff3f6c;
+    background-color: #fff1f2;
+}
